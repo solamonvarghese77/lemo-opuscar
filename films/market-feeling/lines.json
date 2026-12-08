@@ -1,0 +1,44 @@
+[
+ {
+  "id": "v1",
+  "text": "One click. A box at the door.",
+  "voice": "af_heart",
+  "speed": 0.9
+ },
+ {
+  "id": "v2",
+  "text": "Fast, but silent. No one says hello.",
+  "voice": "af_heart",
+  "speed": 0.9
+ },
+ {
+  "id": "v3",
+  "text": "Now step into a real market.",
+  "voice": "af_heart",
+  "speed": 0.9
+ },
+ {
+  "id": "v4",
+  "text": "Colour, fresh fruit, a slower breath.",
+  "voice": "af_heart",
+  "speed": 0.9
+ },
+ {
+  "id": "v5",
+  "text": "Families wander, choose and laugh together.",
+  "voice": "af_heart",
+  "speed": 0.9
+ },
+ {
+  "id": "v6",
+  "text": "A kind word and a fresh pick lift the whole day.",
+  "voice": "af_heart",
+  "speed": 0.9
+ },
+ {
+  "id": "v7",
+  "text": "Not just shopping. A feeling.",
+  "voice": "af_heart",
+  "speed": 0.9
+ }
+]
